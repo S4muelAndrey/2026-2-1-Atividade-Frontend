@@ -1,4 +1,3 @@
-
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
@@ -14,7 +13,10 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Início | Samuel Andrey Teixeira Rigo",
+  title: {
+    default: "Início | Samuel Andrey Teixeira Rigo",
+    template: "%s | Samuel Andrey Teixeira Rigo",
+  },
   description: "Atividade de desenvolvimento frontend.",
   icons: {
     icon: "/favicon.svg",
@@ -25,7 +27,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="pt-BR"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`dark ${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col">{children}</body>
     </html>

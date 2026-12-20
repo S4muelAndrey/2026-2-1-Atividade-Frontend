@@ -10,25 +10,25 @@
 - **Aluno**: Samuel Andrey Teixeira Rigo
 - **Data de entrega**: por causa da festividade do aniversário de Amanda, dia 29/06/2026
 ## Checklist (passo a passo da tarefa)
-- [ ] 1. Fork desse repositório
-- [ ] 2. Colocar o nome nesse arquivo `README.md`, substituindo FIXME por seu nome na linha 10
-- [ ] 3. Criar um projeto next configurando para biome, typescript, tailwindcss
-- [ ] 4. Adicionar a lib [shadcnui](https://ui.shadcn.com/)
-- [ ] 5. Commit com mensagem "criado e configurado app inicial"
-- [ ] 6. Modificar a tela inicial com as seguintes informações
-  - [ ] Nome do aluno (`/src/app/page.tsx`)
-  - [ ] Modificar o título e o ícone da aplicação (`/src/app/layout.tsx`)
-  - [ ] Adicionar link para a página de login
-  - [ ] Commit com a mensagem "Modificado tela e layout inicial"
-- [ ] 7. Adicionar tela de autenticação
-  - [ ] Criar página `/src/app/auth/page.tsx`)
-  - [ ] Adicionar formulário de autenticação
-  - [ ] Use pelo menos 1 dos hooks de estado (useState, useReducer, useForm, etc)
-  - [ ] Verifique / valide apelido e senha
-  - [ ] Autentique usando o dummyjson (ver documentação em https://dummyjson.com/docs/auth)
-  - [ ] Armazene localmente os dados do usuário
-  - [ ] Redirecione para uma página de dashboard, ainda não criada `/dasboard`
-  - [ ] Commit com a mensagem "Criado o login"
+- [x] 1. Fork desse repositório
+- [x] 2. Colocar o nome nesse arquivo `README.md`, substituindo FIXME por seu nome na linha 10
+- [x] 3. Criar um projeto next configurando para biome, typescript, tailwindcss
+- [x] 4. Adicionar a lib [shadcnui](https://ui.shadcn.com/)
+- [x] 5. Commit com mensagem "criado e configurado app inicial"
+- [x] 6. Modificar a tela inicial com as seguintes informações
+  - [x] Nome do aluno (`/src/app/page.tsx`)
+  - [x] Modificar o título e o ícone da aplicação (`/src/app/layout.tsx`)
+  - [x] Adicionar link para a página de login
+  - [x] Commit com a mensagem "Modificado tela e layout inicial"
+- [x] 7. Adicionar tela de autenticação
+  - [x] Criar página `/src/app/auth/page.tsx`)
+  - [x] Adicionar formulário de autenticação
+  - [x] Use pelo menos 1 dos hooks de estado (useState, useReducer, useForm, etc)
+  - [x] Verifique / valide apelido e senha
+  - [x] Autentique usando o dummyjson (ver documentação em https://dummyjson.com/docs/auth)
+  - [x] Armazene localmente os dados do usuário
+  - [x] Redirecione para uma página de dashboard, ainda não criada `/dasboard`
+  - [x] Commit com a mensagem "Criado o login"
 - [ ] 8. criar a tela de dashboard
   - [ ] Criar página `/src/app/dashboard/page.tsx`)
   - [ ] Verifique se usuário esta conectado (pode usar middleware.ts)
